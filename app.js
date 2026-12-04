@@ -1,6 +1,5 @@
 (() => {
   const RELEASES_REPO = 'ismlahmt/teleremo-web';
-  const FALLBACK_REPO = 'ismlahmt/teleremo';
   const SUPPORTED_LANGS = ['tr', 'en', 'zh', 'nl', 'es', 'fr'];
 
   // =========================================================
@@ -697,7 +696,7 @@
   };
 
   const savedLang = localStorage.getItem('teleremo_lang');
-  let currentLang = SUPPORTED_LANGS.includes(savedLang) ? savedLang : 'tr';
+  let currentLang = SUPPORTED_LANGS.includes(savedLang) ? savedLang : 'en';
   const savedTheme = localStorage.getItem('teleremo_theme');
   let currentTheme = savedTheme === 'dark' ? 'dark' : 'light';
   let latestExeAsset = null;
@@ -731,7 +730,7 @@
 
     const langCurrentLabel = document.getElementById('langCurrentLabel');
     if (langCurrentLabel) {
-      langCurrentLabel.textContent = LANG_NAMES[currentLang] || 'Türkçe';
+      langCurrentLabel.textContent = LANG_NAMES[currentLang] || 'English';
     }
 
     document.querySelectorAll('.lang-option').forEach((btn) => {
@@ -1101,10 +1100,7 @@
 
   async function loadDownloadAssets() {
     try {
-      let release = await fetchLatestRelease(RELEASES_REPO);
-      if (!release) {
-        release = await fetchLatestRelease(FALLBACK_REPO);
-      }
+      const release = await fetchLatestRelease(RELEASES_REPO);
       if (release && Array.isArray(release.assets)) {
         latestExeAsset = release.assets.find((a) => /\.exe$/i.test(a.name)) || null;
         latestApkAsset = release.assets.find((a) => /\.apk$/i.test(a.name)) || null;
