@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teleremo — Bilgisayarınız İçin Akıllı Uzaktan Kumanda Sunucusu</title>
+  <meta name="description" content="Teleremo PC Sunucusu ile Windows bilgisayarınızı aynı Wi-Fi ağı üzerinden telefonunuzla güvenli bir şekilde kontrol edin. 15 saniyelik dinamik PIN, medya kontrolü ve Smart Alt+Tab.">
+  <meta name="theme-color" content="#090D16">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Teleremo PC Sunucusu">
+  <meta property="og:description" content="Telefonunuzu Windows bilgisayarınız için hızlı, güvenli ve reklamsız bir uzaktan kumandaya dönüştürün.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/icon.png">
+
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/icon.png" alt="Teleremo Logo" class="brand-icon">
+        <span class="brand-name">Teleremo</span>
+        <span class="brand-badge">PC Server</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features" data-i18n="nav.features">Özellikler</a>
+        <a href="#how-it-works" data-i18n="nav.how">Nasıl Çalışır?</a>
+        <a href="#releases" data-i18n="nav.releases">Sürümler</a>
+        <a href="#faq" data-i18n="nav.faq">SSS</a>
+        <a href="https://github.com/ismlahmt/teleremo" target="_blank" rel="noopener noreferrer" class="nav-github">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span data-i18n="nav.source">Kaynak Kod</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Dil değiştir">EN</button>
+        <a href="#releases" class="btn btn-sm btn-primary" data-i18n="nav.download">İndir</a>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.eyebrow">Windows 10 / 11 • Yerel Wi-Fi • Açık Kaynak</span>
+          </div>
+
+          <h1 data-i18n="hero.title">
+            Bilgisayarınızı <span class="text-gradient">Telefonunuzdan</span> Kontrol Edin
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Teleremo PC Sunucusu, arka planda sessizce çalışan hafif bir Windows masaüstü uygulamasıdır. Bulut yok, reklam yok, gecikme yok — yalnızca yerel ağınızda 15 saniyelik dinamik PIN güvenliğiyle anlık kontrol.
+          </p>
+
+          <div class="hero-cta">
+            <a id="heroDownloadBtn" href="https://github.com/ismlahmt/teleremo-web/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="hero.downloadBtn">Windows İçin İndir (.exe)</span>
+            </a>
+            <a href="#how-it-works" class="btn btn-ghost btn-lg" data-i18n="hero.guideBtn">Kurulum Rehberi</a>
+          </div>
+
+          <div class="release-meta-line" id="heroReleaseMeta">
+            <span class="meta-pill" id="releaseVersionBadge">Sürüm yükleniyor...</span>
+            <span class="meta-dot">•</span>
+            <span data-i18n="hero.metaPlatform">NSIS Kurulum Sihirbazı (64-bit)</span>
+            <span class="meta-dot">•</span>
+            <span data-i18n="hero.metaPort">Port 3000 / HTTP</span>
+          </div>
+        </div>
+
+        <!-- Interactive PC Server + Phone Control Live Demo -->
+        <div class="hero-demo">
+          <div class="demo-window">
+            <div class="window-bar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-title">Teleremo Sunucusu</div>
+              <div class="tray-pill">
+                <span class="tray-dot"></span>
+                <span data-i18n="demo.tray">Sistem Tepsisi</span>
+              </div>
+            </div>
+
+            <div class="demo-body">
+              <!-- Live 15s PIN Ring (mirrors server/index.html) -->
+              <div class="server-panel">
+                <p class="server-heading" data-i18n="demo.pinTitle">Bağlantı Şifresi (PIN)</p>
+                <div class="timer-ring-wrap">
+                  <svg class="timer-svg" viewBox="0 0 250 250">
+                    <circle class="ring-bg" cx="125" cy="125" r="110"></circle>
+                    <circle class="ring-progress" id="demoProgressCircle" cx="125" cy="125" r="110"></circle>
+                  </svg>
+                  <div class="pin-value" id="demoPinText">4829</div>
+                </div>
+                <p class="server-hint" data-i18n="demo.pinHint">15 saniyede bir otomatik yenilenir</p>
+              </div>
+
+              <!-- Interactive Pairing & Control Simulator -->
+              <div class="client-panel">
+                <div class="client-header">
+                  <span class="client-status" id="demoClientStatus">
+                    <span class="status-dot offline"></span>
+                    <span data-i18n="demo.waitingPair">Eşleşme bekleniyor</span>
+                  </span>
+                  <span class="ip-chip">192.168.1.42:3000</span>
+                </div>
+
+                <!-- Pairing step -->
+                <div class="pair-box" id="demoPairBox">
+                  <label for="demoPinInput" class="pair-label" data-i18n="demo.enterPin">Ekrandaki PIN kodunu girip test edin:</label>
+                  <div class="pair-input-row">
+                    <input id="demoPinInput" type="text" maxlength="4" inputmode="numeric" placeholder="0000" autocomplete="off">
+                    <button id="demoPairBtn" class="btn btn-sm btn-primary" type="button" data-i18n="demo.pairBtn">Bağlan</button>
+                  </div>
+                  <button id="demoAutoPairBtn" class="auto-fill-link" type="button" data-i18n="demo.autoFill">Mevcut PIN'i otomatik doldur</button>
+                  <p class="pair-error" id="demoPairError"></p>
+                </div>
+
+                <!-- Connected Remote Controls -->
+                <div class="remote-sim hidden" id="demoRemoteControls">
+                  <div class="remote-grid">
+                    <button type="button" class="remote-btn" data-cmd="media/backward" data-desc="Left Arrow (Geri Sar)">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 19 2 12 11 5 11 19"/><polygon points="22 19 13 12 22 5 22 19"/></svg>
+                      <span data-i18n="demo.btnBack">Geri</span>
+                    </button>
+                    <button type="button" class="remote-btn remote-btn-accent" data-cmd="media/play_pause" data-desc="Space (Oynat / Duraklat)">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                      <span>Play/Pause</span>
+                    </button>
+                    <button type="button" class="remote-btn" data-cmd="media/forward" data-desc="Right Arrow (İleri Sar)">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 19 22 12 13 5 13 19"/><polygon points="2 19 11 12 2 5 2 19"/></svg>
+                      <span data-i18n="demo.btnFwd">İleri</span>
+                    </button>
+                    <button type="button" class="remote-btn" data-cmd="system/vol_down" data-desc="AudioVolDown (Sistem Sesi -)">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                      <span data-i18n="demo.btnVolDown">Ses -</span>
+                    </button>
+                    <button type="button" class="remote-btn remote-btn-blue" data-cmd="system/alt_tab" data-desc="LeftAlt + Tab (1.5s Smart Hold)">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 21h12a2 2 0 0 0 2-2V7"/></svg>
+                      <span>Alt+Tab</span>
+                    </button>
+                    <button type="button" class="remote-btn" data-cmd="system/vol_up" data-desc="AudioVolUp (Sistem Sesi +)">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                      <span data-i18n="demo.btnVolUp">Ses +</span>
+                    </button>
+                  </div>
+                  <div class="api-console" id="demoApiLog">
+                    <code>POST /api/verify_pin → 200 OK (Token alındı)</code>
+                  </div>
+                  <button id="demoDisconnectBtn" class="auto-fill-link" type="button" data-i18n="demo.resetDemo">Eşleşmeyi sıfırla</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="features.tag">Özellikler</span>
+          <h2 data-i18n="features.title">PC Sunucusu Neler Sunuyor?</h2>
+          <p data-i18n="features.subtitle">Yalnızca ihtiyacınız olan kontroller; gereksiz arka plan servisleri ve karmaşık ayarlar olmadan.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-emerald">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 data-i18n="feat.pinTitle">15 Saniyelik Dinamik PIN</h3>
+            <p data-i18n="feat.pinDesc">Her 15 saniyede yenilenen 4 haneli güvenlik koduyla yalnızca sizin onayladığınız cihazlar eşleşebilir. Doğrulama sonrası kalıcı oturum token'ı oluşturulur.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </div>
+            <h3 data-i18n="feat.discTitle">Otomatik Ağ Keşfi</h3>
+            <p data-i18n="feat.discDesc">IP adresi yazmanıza gerek yok. Mobil uygulama aynı Wi-Fi alt ağını tarayarak bilgisayar adını ve IP adresini saniyeler içinde bulur.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-emerald">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <h3 data-i18n="feat.mediaTitle">Medya & YouTube Kontrolü</h3>
+            <p data-i18n="feat.mediaDesc">Oynat/duraklat, basılı tutunca seri ileri/geri sarma, Shift+N / Shift+P ile sonraki veya önceki video geçişi ve uygulama içi ses yönetimi.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 data-i18n="feat.altTabTitle">Smart Alt+Tab</h3>
+            <p data-i18n="feat.altTabDesc">İlk dokunuşta Alt tuşunu basılı tutar, her dokunuşta Tab ile açık pencereler arasında gezer ve 1.5 saniye sonra otomatik olarak bırakır.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-purple">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 data-i18n="feat.trayTitle">Sistem Tepsisinde Sessiz</h3>
+            <p data-i18n="feat.trayDesc">Pencereyi kapatsanız bile sunucu kapanmaz; sağ alt görev çubuğundan minimum kaynak tüketimiyle çalışmaya devam eder.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-amber">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            </div>
+            <h3 data-i18n="feat.updateTitle">Otomatik Güncelleme</h3>
+            <p data-i18n="feat.updateDesc">Yerleşik electron-updater altyapısı ile yeni sürümleri doğrudan uygulama tepsisinden kontrol edin ve tek tıkla güncel kalın.</p>
+          </article>
+        </div>
+
+        <!-- Ecosystem Banner (Mobile + Samsung TV) -->
+        <div class="ecosystem-card">
+          <div class="ecosystem-content">
+            <span class="eco-pill" data-i18n="eco.tag">Teleremo Ekosistemi</span>
+            <h3 data-i18n="eco.title">Tek Mobil Uygulama, Hem PC Hem Samsung Smart TV</h3>
+            <p data-i18n="eco.desc">
+              Teleremo mobil istemcisi yalnızca bilgisayar sunucunuzla değil, aynı ağdaki Samsung Smart TV'nizle de doğrudan haberleşebilir. Film izlerken PC'den TV'ye tek dokunuşla geçin.
+            </p>
+          </div>
+          <div class="ecosystem-badges">
+            <div class="eco-badge">
+              <span class="eco-dot eco-blue"></span>
+              <span>Windows PC Server</span>
+            </div>
+            <div class="eco-badge">
+              <span class="eco-dot eco-emerald"></span>
+              <span>Samsung Smart TV</span>
+            </div>
+            <div class="eco-badge">
+              <span class="eco-dot eco-slate"></span>
+              <span>React Native / Expo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="how.tag">Kurulum</span>
+          <h2 data-i18n="how.title">4 Adımda Bağlanın</h2>
+          <p data-i18n="how.subtitle">Karmaşık port yönlendirmeleri veya hesap oluşturma adımları olmadan bir dakikada hazır.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3 data-i18n="how.s1Title">Sunucuyu İndirin</h3>
+            <p data-i18n="how.s1Desc">Sürümler bölümünden <code>Teleremo Setup</code> (.exe) kurulum dosyasını indirin ve Windows bilgisayarınıza kurun.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3 data-i18n="how.s2Title">Tepside Başlatın</h3>
+            <p data-i18n="how.s2Desc">Kurulum sonrası uygulama otomatik açılır ve görev çubuğu tepsisine yerleşir. Ekranda 15 saniyelik PIN belirir.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3 data-i18n="how.s3Title">Aynı Wi-Fi'da Tarayın</h3>
+            <p data-i18n="how.s3Desc">Telefonunuzu ve PC'nizi aynı Wi-Fi ağına bağlayın. Teleremo mobil uygulamasında "PC'ye Bağlan → Cihaz Bul"a dokunun.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3 data-i18n="how.s4Title">PIN Girin ve Yönetin</h3>
+            <p data-i18n="how.s4Desc">PC penceresindeki 4 haneli PIN kodunu girin. "Beni Hatırla" açıkken sonraki bağlantılar otomatik gerçekleşir.</p>
+          </div>
+        </div>
+
+        <div class="specs-strip">
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.engine">Altyapı</span>
+            <span class="spec-val">Electron + Express</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.input">Girdi Motoru</span>
+            <span class="spec-val">@nut-tree-fork/nut-js</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.port">Varsayılan Port</span>
+            <span class="spec-val">3000 (Yerel TCP)</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.os">İşletim Sistemi</span>
+            <span class="spec-val">Windows 10 / 11 (x64)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Releases & Download Section -->
+    <section id="releases" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="rel.tag">İndirmeler & Sürümler</span>
+          <h2 data-i18n="rel.title">En Güncel Sürümü İndirin</h2>
+          <p data-i18n="rel.subtitle">Tüm resmi kurulum dosyaları GitHub Releases üzerinden doğrudan sunulmaktadır.</p>
+        </div>
+
+        <div class="download-layout">
+          <!-- Primary Latest Release Card -->
+          <div class="release-main-card">
+            <div class="release-top">
+              <div>
+                <span class="latest-pill" id="latestTagPill">Latest Release</span>
+                <h3 id="latestReleaseTitle">Teleremo PC Sunucusu</h3>
+              </div>
+              <span class="release-date" id="latestReleaseDate">—</span>
+            </div>
+
+            <p class="release-notes-preview" id="latestReleaseNotes" data-i18n="rel.loading">
+              GitHub Releases bilgileri kontrol ediliyor...
+            </p>
+
+            <div class="download-buttons">
+              <a id="winDownloadBtn" href="https://github.com/ismlahmt/teleremo-web/releases" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 5.5L10.5 4.4V11.5H3V5.5ZM11.5 4.2L21 2.8V11.5H11.5V4.2ZM3 12.5H10.5V19.6L3 18.5V12.5ZM11.5 12.5H21V21.2L11.5 19.8V12.5Z"/></svg>
+                <span id="winDownloadLabel" data-i18n="rel.winBtn">Windows Kurulum (.exe)</span>
+              </a>
+
+              <a id="apkDownloadBtn" href="https://github.com/ismlahmt/teleremo-web/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg hidden">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                <span id="apkDownloadLabel">Android APK</span>
+              </a>
+
+              <a href="https://github.com/ismlahmt/teleremo-web/releases" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg" data-i18n="rel.allBtn">
+                Tüm Sürümler
+              </a>
+            </div>
+
+            <div class="asset-meta" id="assetMetaRow"></div>
+          </div>
+
+          <!-- Release History List -->
+          <div class="release-history-card">
+            <h4 data-i18n="rel.historyTitle">Sürüm Geçmişi</h4>
+            <div class="release-list" id="releaseHistoryList">
+              <div class="release-item skeleton">Yükleniyor...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="faq.tag">Sıkça Sorulan Sorular</span>
+          <h2 data-i18n="faq.title">Merak Edilenler</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">İnternet bağlantısı veya hesap açmak gerekiyor mu?</summary>
+            <p data-i18n="faq.a1">Hayır. Teleremo tamamen yerel Wi-Fi ağınız üzerinde (HTTP üzerinden 3000 portundan) çalışır. Hiçbir komut internete veya harici bir sunucuya gitmez.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">Windows SmartScreen "Kişisel bilgisayarınız korundu" uyarısı verirse ne yapmalıyım?</summary>
+            <p data-i18n="faq.a2">Teleremo açık kaynaklı ve bağımsız geliştirilen bir uygulamadır; ticari EV kod imzalama sertifikası bulunmadığı için Windows ilk çalıştırmada uyarı gösterebilir. "Ek bilgi"ye tıklayıp "Yine de çalıştır" diyerek kuruluma devam edebilirsiniz. Tüm kaynak kodlar GitHub'da açıktır.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">Telefonum bilgisayarımı ağda bulamazsa ne kontrol etmeliyim?</summary>
+            <p data-i18n="faq.a3">Telefon ve bilgisayarın aynı Wi-Fi ağına bağlı olduğundan emin olun (misafir ağı veya AP Isolation kapalı olmalıdır). Ayrıca Windows Güvenlik Duvarı'nın Teleremo veya 3000 TCP portuna özel ağda izin verdiğini kontrol edin; gerekirse PC penceresinde görünen yerel IP adresini manuel girebilirsiniz.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">Pencereyi çarpıdan kapatınca sunucu kapanıyor mu?</summary>
+            <p data-i18n="faq.a4">Hayır. Pencere kapatıldığında uygulama sağ alt görev çubuğundaki sistem tepsisine gizlenir ve komutları dinlemeye devam eder. Tamamen sonlandırmak için tepsi simgesine sağ tıklayıp "Kapat"ı seçebilirsiniz.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="Teleremo" width="28" height="28">
+        <div>
+          <strong>Teleremo</strong>
+          <span data-i18n="footer.desc">Açık Kaynak PC & Smart TV Uzaktan Kumanda Projesi</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ismlahmt/teleremo" target="_blank" rel="noopener noreferrer" data-i18n="footer.codeRepo">Kaynak Kodu (teleremo)</a>
+        <a href="https://github.com/ismlahmt/teleremo-web/releases" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">Sürümler (Releases)</a>
+        <a href="https://github.com/ismlahmt/teleremo/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Hata Bildir</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
