@@ -24,7 +24,7 @@
       'demo.windowTitle': 'Teleremo Sunucusu',
       'demo.tray': 'Çalışıyor',
       'demo.pinTitle': 'Bağlantı Şifresi (PIN)',
-      'demo.pinHint': '15 saniyede bir otomatik yenilenir',
+      'demo.pinHint': '30 saniyede bir otomatik yenilenir',
       'demo.waitingPair': 'Eşleşme bekleniyor',
       'demo.paired': 'Telefon Bağlı',
       'demo.deviceName': 'Ev Bilgisayarı',
@@ -51,7 +51,7 @@
       'features.subtitle': 'Bilgisayarınızın başından kalkmadan günlük tüm kontroller parmağınızın ucunda.',
       'feat.pinTitle': 'Güvenli Tek Seferlik Şifre',
       'feat.pinDesc':
-        'Her 15 saniyede bir değişen 4 haneli şifre sayesinde bilgisayarınıza yalnızca sizin onayladığınız telefon bağlanır. İlk bağlantıdan sonra sizi hatırlar.',
+        'Her 30 saniyede bir değişen 4 haneli şifre sayesinde bilgisayarınıza yalnızca sizin onayladığınız telefon bağlanır. İlk bağlantıdan sonra sizi hatırlar.',
       'feat.discTitle': 'Tek Dokunuşla Cihaz Bulma',
       'feat.discDesc':
         'Karmaşık ayarlar ya da adresler yazmanıza gerek yok. Aynı Wi-Fi ağındayken telefonunuz bilgisayarınızı saniyeler içinde kendiliğinden bulur.',
@@ -141,7 +141,7 @@
       'demo.windowTitle': 'Teleremo Server',
       'demo.tray': 'Running',
       'demo.pinTitle': 'Pairing Code (PIN)',
-      'demo.pinHint': 'Automatically refreshes every 15 seconds',
+      'demo.pinHint': 'Automatically refreshes every 30 seconds',
       'demo.waitingPair': 'Waiting to connect',
       'demo.paired': 'Phone Connected',
       'demo.deviceName': 'Home PC',
@@ -168,7 +168,7 @@
       'features.subtitle': 'Everyday controls right at your fingertips without getting up from your seat.',
       'feat.pinTitle': 'Safe One-Time Code',
       'feat.pinDesc':
-        'A 4-digit code refreshes every 15 seconds so only phones you approve can connect. After the first time, it remembers your phone.',
+        'A 4-digit code refreshes every 30 seconds so only phones you approve can connect. After the first time, it remembers your phone.',
       'feat.discTitle': 'One-Tap Device Discovery',
       'feat.discDesc':
         'No complicated addresses to type. While on the same home Wi-Fi, your phone automatically finds your computer in seconds.',
@@ -256,7 +256,7 @@
       'demo.windowTitle': 'Teleremo 服务端',
       'demo.tray': '运行中',
       'demo.pinTitle': '连接密码 (PIN)',
-      'demo.pinHint': '每 15 秒自动更新一次',
+      'demo.pinHint': '每 30 秒自动更新一次',
       'demo.waitingPair': '等待连接',
       'demo.paired': '手机已连接',
       'demo.deviceName': '我的电脑',
@@ -282,7 +282,7 @@
       'features.title': 'Teleremo 能为您做什么？',
       'features.subtitle': '无需离开沙发，日常常用控制尽在掌握。',
       'feat.pinTitle': '安全一次性密码',
-      'feat.pinDesc': '4 位数字密码每 15 秒刷新一次，只有您确认的手机才能连接。首次配对后会自动记住您的设备。',
+      'feat.pinDesc': '4 位数字密码每 30 秒刷新一次，只有您确认的手机才能连接。首次配对后会自动记住您的设备。',
       'feat.discTitle': '一键自动发现电脑',
       'feat.discDesc': '不用输入任何复杂信息。只要手机和电脑连着同一个 Wi-Fi，几秒钟就能自动找到电脑。',
       'feat.mediaTitle': '电影与视频控制',
@@ -357,7 +357,7 @@
       'demo.windowTitle': 'Teleremo Server',
       'demo.tray': 'Actief',
       'demo.pinTitle': 'Koppelcode (PIN)',
-      'demo.pinHint': 'Vernieuwt automatisch elke 15 seconden',
+      'demo.pinHint': 'Vernieuwt automatisch elke 30 seconden',
       'demo.waitingPair': 'Wachten op verbinding',
       'demo.paired': 'Telefoon Verbonden',
       'demo.deviceName': 'Thuis-PC',
@@ -384,7 +384,7 @@
       'features.subtitle': 'Alle dagelijkse bediening binnen handbereik zonder op te staan.',
       'feat.pinTitle': 'Veilige Eenmalige Code',
       'feat.pinDesc':
-        'Een 4-cijferige code wisselt elke 15 seconden zodat alleen door u goedgekeurde telefoons kunnen verbinden. Daarna onthoudt hij uw telefoon.',
+        'Een 4-cijferige code wisselt elke 30 seconden zodat alleen door u goedgekeurde telefoons kunnen verbinden. Daarna onthoudt hij uw telefoon.',
       'feat.discTitle': 'Met Eén Tik Gevonden',
       'feat.discDesc':
         'Geen lastige adressen invoeren. Zolang u op hetzelfde Wi-Fi-netwerk zit, vindt uw telefoon de computer binnen enkele seconden.',
@@ -472,7 +472,7 @@
       'demo.windowTitle': 'Servidor Teleremo',
       'demo.tray': 'Activo',
       'demo.pinTitle': 'Código de Conexión (PIN)',
-      'demo.pinHint': 'Se renueva automáticamente cada 15 segundos',
+      'demo.pinHint': 'Se renueva automáticamente cada 30 segundos',
       'demo.waitingPair': 'Esperando conexión',
       'demo.paired': 'Teléfono Conectado',
       'demo.deviceName': 'PC del Hogar',
@@ -499,7 +499,7 @@
       'features.subtitle': 'Todos los controles diarios al alcance de tu mano sin levantarte.',
       'feat.pinTitle': 'Código Seguro de un Solo Uso',
       'feat.pinDesc':
-        'Un código de 4 dígitos cambia cada 15 segundos para que solo tu teléfono autorizado pueda conectarse. Después de la primera vez, te recordará.',
+        'Un código de 4 dígitos cambia cada 30 segundos para que solo tu teléfono autorizado pueda conectarse. Después de la primera vez, te recordará.',
       'feat.discTitle': 'Encuentra tu PC en un Toque',
       'feat.discDesc':
         'Sin direcciones complicadas. Si ambos están en el mismo Wi-Fi, tu teléfono encuentra tu ordenador automáticamente en segundos.',
@@ -587,7 +587,7 @@
       'demo.windowTitle': 'Serveur Teleremo',
       'demo.tray': 'Actif',
       'demo.pinTitle': 'Code de Connexion (PIN)',
-      'demo.pinHint': 'Renouvelé automatiquement toutes les 15 s',
+      'demo.pinHint': 'Renouvelé automatiquement toutes les 30 s',
       'demo.waitingPair': 'En attente de connexion',
       'demo.paired': 'Téléphone Connecté',
       'demo.deviceName': 'PC Familial',
@@ -614,7 +614,7 @@
       'features.subtitle': 'Toutes vos commandes du quotidien au bout des doigts, sans vous lever.',
       'feat.pinTitle': 'Code Sécurisé à Usage Unique',
       'feat.pinDesc':
-        'Un code à 4 chiffres change toutes les 15 secondes afin que seul votre téléphone autorisé puisse se connecter. Ensuite, il vous reconnaît automatiquement.',
+        'Un code à 4 chiffres change toutes les 30 secondes afin que seul votre téléphone autorisé puisse se connecter. Ensuite, il vous reconnaît automatiquement.',
       'feat.discTitle': 'Détection en Un Geste',
       'feat.discDesc':
         'Aucune adresse compliquée à saisir. Sur le même Wi-Fi domestique, votre téléphone trouve votre ordinateur en quelques secondes.',
@@ -851,7 +851,7 @@
   // =========================================================
   // 3. Interactive 15s PIN & Remote Simulator
   // =========================================================
-  const TOTAL_DURATION = 15000;
+  const TOTAL_DURATION = 30000;
   const CIRCLE_LENGTH = 2 * Math.PI * 110;
   const progressCircle = document.getElementById('demoProgressCircle');
   const pinText = document.getElementById('demoPinText');
