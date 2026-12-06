@@ -1242,6 +1242,7 @@ section {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 20px;
 }
 
@@ -1254,6 +1255,26 @@ section {
 
 .footer-links a:hover {
   color: var(--text);
+}
+
+.footer-links a.footer-coffee-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #b45309;
+  font-weight: 700;
+}
+
+[data-theme="dark"] .footer-links a.footer-coffee-link {
+  color: #fbbf24;
+}
+
+.footer-links a.footer-coffee-link:hover {
+  background: rgba(245, 158, 11, 0.22);
 }
 
 /* Responsive */

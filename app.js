@@ -11,6 +11,8 @@
       'nav.how': 'Nasıl Kurulur?',
       'nav.download': 'İndir',
       'nav.faq': 'SSS',
+      'nav.privacy': 'Gizlilik Politikası',
+      'nav.coffee': 'Kahve Ismarla ☕',
       'hero.eyebrow': 'Windows 10 & 11 • Ev Wi-Fi Ağı • Ücretsiz',
       'hero.title': 'Bilgisayarınızı <span class="text-gradient">Telefonunuzdan</span> Kontrol Edin',
       'hero.subtitle':
@@ -128,6 +130,8 @@
       'nav.how': 'How to Set Up',
       'nav.download': 'Download',
       'nav.faq': 'FAQ',
+      'nav.privacy': 'Privacy Policy',
+      'nav.coffee': 'Buy Me a Coffee ☕',
       'hero.eyebrow': 'Windows 10 & 11 • Home Wi-Fi • Free',
       'hero.title': 'Control Your PC Directly From <span class="text-gradient">Your Phone</span>',
       'hero.subtitle':
@@ -243,6 +247,8 @@
       'nav.how': '安装教程',
       'nav.download': '下载',
       'nav.faq': '常见问题',
+      'nav.privacy': '隐私政策',
+      'nav.coffee': '请我喝杯咖啡 ☕',
       'hero.eyebrow': 'Windows 10 & 11 • 家庭 Wi-Fi • 免费使用',
       'hero.title': '用您的<span class="text-gradient">手机</span>轻松控制电脑',
       'hero.subtitle':
@@ -344,6 +350,8 @@
       'nav.how': 'Installatie',
       'nav.download': 'Downloaden',
       'nav.faq': 'Veelgestelde vragen',
+      'nav.privacy': 'Privacybeleid',
+      'nav.coffee': 'Koop een kopje koffie ☕',
       'hero.eyebrow': 'Windows 10 & 11 • Thuis-Wi-Fi • Gratis',
       'hero.title': 'Bedien Uw Computer Direct Vanaf <span class="text-gradient">Uw Telefoon</span>',
       'hero.subtitle':
@@ -459,6 +467,8 @@
       'nav.how': 'Cómo instalar',
       'nav.download': 'Descargar',
       'nav.faq': 'Preguntas',
+      'nav.privacy': 'Política de Privacidad',
+      'nav.coffee': 'Invítame un café ☕',
       'hero.eyebrow': 'Windows 10 y 11 • Wi-Fi del Hogar • Gratis',
       'hero.title': 'Controla tu PC Directamente Desde <span class="text-gradient">tu Teléfono</span>',
       'hero.subtitle':
@@ -574,6 +584,8 @@
       'nav.how': 'Installation',
       'nav.download': 'Télécharger',
       'nav.faq': 'FAQ',
+      'nav.privacy': 'Confidentialité',
+      'nav.coffee': 'Offrir un café ☕',
       'hero.eyebrow': 'Windows 10 & 11 • Wi-Fi Domestique • Gratuit',
       'hero.title': 'Contrôlez Votre PC Depuis <span class="text-gradient">Votre Téléphone</span>',
       'hero.subtitle':
