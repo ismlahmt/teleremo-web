@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Teleremo</title>
+  <meta name="description" content="Terms of Service for Teleremo Mobile App and Teleremo PC Server.">
+  <meta name="theme-color" content="#E8EDF4">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .policy-wrap {
+      padding: 44px 0 72px;
+    }
+    .policy-card {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 38px;
+      box-shadow: var(--card-shadow);
+    }
+    .policy-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .policy-lang-tabs {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--surface-subtle);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .policy-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .policy-tab.active {
+      background: var(--emerald);
+      color: #fff;
+    }
+    .policy-card h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+      letter-spacing: -0.02em;
+    }
+    .policy-updated {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin: 0;
+    }
+    .policy-card h2 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+    .policy-card p, .policy-card li {
+      color: var(--text-soft);
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+    .policy-card ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    .policy-card a {
+      color: var(--emerald-text);
+      font-weight: 600;
+      word-break: break-word;
+    }
+    @media (max-width: 600px) {
+      .policy-card {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Teleremo Logo" class="brand-icon">
+        <span class="brand-name">Teleremo</span>
+        <span class="brand-badge">PC / TV Remote</span>
+      </a>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-toggle-btn" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <svg id="themeIconSun" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="index.html" class="btn btn-sm btn-ghost">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="policy-wrap">
+    <div class="container">
+      <article class="policy-card">
+        <div class="policy-top">
+          <div>
+            <h1 id="termsTitle">Terms of Service</h1>
+            <p class="policy-updated" id="termsUpdated">Effective Date: December 7, 2026</p>
+          </div>
+          <div class="policy-lang-tabs" role="tablist" aria-label="Language">
+            <button type="button" class="policy-tab active" data-terms-lang="en">English</button>
+            <button type="button" class="policy-tab" data-terms-lang="tr">Türkçe</button>
+          </div>
+        </div>
+
+        <section id="termsEn">
+          <p>
+            By downloading, installing, or using the <strong>Teleremo</strong> mobile application or the companion <strong>Teleremo PC Server</strong> software ("Teleremo", "the Software"), you agree to be bound by these Terms of Service. If you do not agree, please discontinue use and uninstall the Software.
+          </p>
+
+          <h2>1. Description of Service</h2>
+          <p>
+            Teleremo is a local-network remote control utility that enables your mobile device to send media, volume, window-switching, and navigation commands to your Windows PC or compatible Smart TV over Wi-Fi.
+          </p>
+
+          <h2>2. Authorized Use &amp; Responsibilities</h2>
+          <ul>
+            <li>You may only use Teleremo to control computers, Smart TVs, and local networks that you own or have explicit permission to control.</li>
+            <li>You are responsible for keeping pairing codes (PINs), connected devices, and local network access secure. We recommend keeping Teleremo PC Server closed or using Single-Device mode when operating on shared or untrusted Wi-Fi networks.</li>
+            <li>You agree not to reverse engineer, redistribute modified commercial binaries under the Teleremo name, or use the Software for any unlawful purpose.</li>
+          </ul>
+
+          <h2>3. Advertising &amp; Optional Purchases</h2>
+          <ul>
+            <li>The free mobile app may display banner advertisements served by <strong>Google AdMob</strong>.</li>
+            <li>Optional digital upgrades (such as future Ad-Free access) are processed exclusively through <strong>Google Play Billing</strong> and are governed by Google Play's refund and payment terms.</li>
+            <li>Voluntary tips made outside the app (such as via Buy Me a Coffee on our website) are optional gifts and do not constitute an obligation to provide custom features or separate warranties.</li>
+          </ul>
+
+          <h2>4. Privacy</h2>
+          <p>
+            Your use of Teleremo is also governed by our <a href="privacy.html">Privacy Policy</a>, which explains local network communication and third-party advertising data practices.
+          </p>
+
+          <h2>5. Updates &amp; Availability</h2>
+          <p>
+            We may release updates, security fixes, feature changes, or discontinue features at any time. Compatibility with future Windows, Android, iOS, or third-party Smart TV firmware updates cannot be permanently guaranteed.
+          </p>
+
+          <h2>6. Disclaimer of Warranties</h2>
+          <p>
+            Teleremo is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied, including fitness for a particular purpose or uninterrupted network availability.
+          </p>
+
+          <h2>7. Limitation of Liability</h2>
+          <p>
+            To the maximum extent permitted by applicable law, the developer of Teleremo shall not be liable for any indirect, incidental, special, or consequential damages arising out of your use or inability to use the Software, including local network misconfigurations, Smart TV firmware incompatibilities, or unauthorized physical access to your unlocked devices.
+          </p>
+
+          <h2>8. Contact Information</h2>
+          <p>
+            If you have any questions regarding these Terms of Service, please contact: <a href="mailto:jesudeveloper@gmail.com">jesudeveloper@gmail.com</a>
+          </p>
+        </section>
+
+        <section id="termsTr" class="hidden">
+          <p>
+            <strong>Teleremo</strong> mobil uygulamasını veya yardımcı masaüstü programı <strong>Teleremo PC Sunucusu</strong>'nu ("Teleremo", "Yazılım") indirerek, kurarak veya kullanarak aşağıdaki Kullanım Koşullarını kabul etmiş sayılırsınız. Koşulları kabul etmiyorsanız lütfen yazılımı kullanmayı bırakıp cihazlarınızdan kaldırın.
+          </p>
+
+          <h2>1. Hizmetin Tanımı</h2>
+          <p>
+            Teleremo; telefonunuzdan aynı yerel Wi-Fi ağı üzerindeki Windows bilgisayarınıza veya uyumlu Smart TV'lere medya, ses, pencere geçişi ve yönlendirme komutları göndermenizi sağlayan bir uzaktan kumanda aracıdır.
+          </p>
+
+          <h2>2. Yetkili Kullanım ve Kullanıcı Sorumlulukları</h2>
+          <ul>
+            <li>Teleremo'yu yalnızca kendinize ait olan veya yönetmek için açık izniniz bulunan bilgisayarlar, Smart TV'ler ve yerel ağlar üzerinde kullanabilirsiniz.</li>
+            <li>Eşleştirme şifrelerinin (PIN), bağlı cihazların ve yerel ağ güvenliğinizin korunması sizin sorumluluğunuzdadır. Ortak veya güvensiz Wi-Fi ağlarında Tek Cihaz modunu korumanız ya da sunucuyu kapalı tutmanız önerilir.</li>
+            <li>Yazılımı hukuka aykırı amaçlarla kullanamaz, tersine mühendislik yaparak Teleremo adıyla değiştirilmiş ticari kopyalarını dağıtamazsınız.</li>
+          </ul>
+
+          <h2>3. Reklamlar ve İsteğe Bağlı Satın Alımlar</h2>
+          <ul>
+            <li>Ücretsiz mobil uygulamada <strong>Google AdMob</strong> üzerinden banner reklamlar gösterilebilir.</li>
+            <li>Gelecekte sunulabilecek isteğe bağlı dijital paketler (örneğin Reklamsız Paket) yalnızca <strong>Google Play Ödeme Sistemi</strong> üzerinden satılır ve Google Play iade/ödeme koşullarına tabidir.</li>
+            <li>Web sitesi üzerinden yapılan gönüllü destekler (örneğin Buy Me a Coffee) tamamen isteğe bağlıdır ve özel geliştirme garantisi doğurmaz.</li>
+          </ul>
+
+          <h2>4. Gizlilik</h2>
+          <p>
+            Teleremo kullanımınız aynı zamanda yerel ağ iletişimi ve reklam işleme esaslarını açıklayan <a href="privacy.html">Gizlilik Politikamıza</a> tabidir.
+          </p>
+
+          <h2>5. Güncellemeler ve Uyumluluk</h2>
+          <p>
+            Geliştirici; güncellemeler ve güvenlik yamaları yayınlayabilir, özellikleri değiştirebilir veya sonlandırabilir. Gelecekteki Windows, Android, iOS ya da üretici kaynaklı Smart TV yazılım güncellemeleriyle kesintisiz uyumluluk garanti edilmez.
+          </p>
+
+          <h2>6. Garanti Reddi</h2>
+          <p>
+            Teleremo <strong>"OLDUĞU GİBİ"</strong> ve <strong>"MEVCUT OLDUĞU ŞEKİLDE"</strong> sunulur; belirli bir amaca uygunluk veya kesintisiz ağ bağlantısı dahil açık ya da zımni hiçbir garanti verilmez.
+          </p>
+
+          <h2>7. Sorumluluk Sınırı</h2>
+          <p>
+            Yürürlükteki yasaların izin verdiği azami ölçüde, yazılımın kullanımından veya kullanılamamasından kaynaklanan (yerel ağ yapılandırma sorunları, TV yazılım uyumsuzlukları veya kilidi açık bırakılan cihazlara yetkisiz erişim gibi) doğrudan veya dolaylı hiçbir zarardan geliştirici sorumlu tutulamaz.
+          </p>
+
+          <h2>8. İletişim</h2>
+          <p>
+            Bu Kullanım Koşulları ile ilgili her türlü soru için bize şu adresten ulaşabilirsiniz: <a href="mailto:jesudeveloper@gmail.com">jesudeveloper@gmail.com</a>
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="Teleremo" width="30" height="30">
+        <div>
+          <strong>Teleremo</strong>
+          <span>PC / TV Remote</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://buymeacoffee.com/ismlahmt" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const savedTheme = localStorage.getItem('teleremo_theme') === 'dark' ? 'dark' : 'light';
+      let currentTheme = savedTheme;
+      const sunIcon = document.getElementById('themeIconSun');
+      const moonIcon = document.getElementById('themeIconMoon');
+
+      function applyTheme(theme) {
+        currentTheme = theme === 'dark' ? 'dark' : 'light';
+        localStorage.setItem('teleremo_theme', currentTheme);
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        if (sunIcon && moonIcon) {
+          sunIcon.classList.toggle('hidden', currentTheme !== 'dark');
+          moonIcon.classList.toggle('hidden', currentTheme === 'dark');
+        }
+      }
+
+      document.getElementById('themeToggle')?.addEventListener('click', () => {
+        applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+      });
+      applyTheme(currentTheme);
+
+      const enSection = document.getElementById('termsEn');
+      const trSection = document.getElementById('termsTr');
+      const titleEl = document.getElementById('termsTitle');
+      const updatedEl = document.getElementById('termsUpdated');
+      const tabs = document.querySelectorAll('[data-terms-lang]');
+
+      function setTermsLang(lang) {
+        const isTr = lang === 'tr';
+        enSection.classList.toggle('hidden', isTr);
+        trSection.classList.toggle('hidden', !isTr);
+        titleEl.textContent = isTr ? 'Kullanım Koşulları' : 'Terms of Service';
+        updatedEl.textContent = isTr ? 'Yürürlük Tarihi: 7 Aralık 2026' : 'Effective Date: December 7, 2026';
+        tabs.forEach((btn) => btn.classList.toggle('active', btn.getAttribute('data-terms-lang') === (isTr ? 'tr' : 'en')));
+      }
+
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => setTermsLang(btn.getAttribute('data-terms-lang')));
+      });
+
+      const savedSiteLang = localStorage.getItem('teleremo_lang');
+      setTermsLang(savedSiteLang === 'tr' ? 'tr' : 'en');
+    })();
+  </script>
+</body>
+</html>
